@@ -36,12 +36,12 @@ There is an input element that creates a pop up dialog for the user to select a 
      ...  
    end
    ```
-4. In `app > actors > generic_file_actor.rb` add the property that links to a generic file to `ref_attrs`:
+4. In `app > actors > generic_file_actor.rb` add the property that links to a generic file with `_attributes` added at the end to `ref_attrs`:
    ```
    class GenericFileActor < Sufia::GenericFile::Actor
      
      def update_metadata(attributes, visibility)
-       ref_attrs = [:related_hosts_attributes, :related_referenced_by_attributes, :related_originals]
+       ref_attrs = [:related_hosts_attributes, :related_referenced_by_attributes, :related_originals_attributes]
        ref_attrs.each{ |attr| set_referenced_files(attr, attributes) }
         
        super(attributes, visibility)
