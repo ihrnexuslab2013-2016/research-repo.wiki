@@ -2,4 +2,4 @@
 
 ## Documentation
 
-* [Select generic file input]
+* [[Select Generic File Input]]
