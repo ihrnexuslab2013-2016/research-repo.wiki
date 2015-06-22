@@ -91,3 +91,7 @@ There are two metadata fields that have an extra attribute: `names` and `note_gr
         label: Director
         type: director
     ...
+
+## Notes
+
+* Make sure to include the `resource_type` attribute in every metadata scheme. Otherwise you won't be able to see the type of a resource in the details page, nor will you be able to change it.
